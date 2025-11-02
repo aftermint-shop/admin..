@@ -1,0 +1,13 @@
+@import url('../user/styles.css');
+
+/* Admin overrides */
+.list{display:flex;flex-direction:column;gap:12px}
+.admin-order{display:flex;gap:12px;align-items:center;background:#ffffff;border-radius:12px;padding:12px;box-shadow:0 1px 3px rgba(0,0,0,.08);transition:transform .2s ease, box-shadow .2s ease}
+.admin-order:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(88, 194, 27, 0.12)}
+.admin-order .meta{flex:1}
+.admin-order .actions{display:flex;align-items:center;gap:8px}
+.admin-order .actions .mdl-button{transition:transform .15s ease, box-shadow .2s ease}
+.admin-order .actions .mdl-button:hover{transform:translateY(-1px)}
+.badge{padding:3px 10px;border-radius:999px;font-size:11px;font-weight:600}
+.badge.pending{background:rgba(255,152,0,.15);color:#e65100}
+.badge.success{background:rgba(76,175,80,.15);color:#2e7d32}
